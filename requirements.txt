@@ -1,0 +1,28 @@
+# API
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+python-dotenv==1.2.4
+
+# Data & ML
+numpy==2.4.6
+pandas==3.1.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+joblib==1.6.0
+
+# NLP
+nltk==3.10.4
+spacy==3.8.18
+gensim==4.4.0
+contractions==0.1.73
+
+# Visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+wordcloud==1.9.6
+
+# Utils / Notebook
+tqdm==4.70.1
+ipykernel==7.4.0
